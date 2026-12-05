@@ -4,8 +4,8 @@
 > 서버비 0원으로 돌아가고, 설치하면 앱처럼 열립니다. → **[moneycodi.com](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)**
 
 [![사이트](https://img.shields.io/badge/moneycodi.com-무료·회원가입%20없음-2f6f4e)](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)
-![페이지](https://img.shields.io/badge/공개%20페이지-136개-lightgrey)
-![가이드](https://img.shields.io/badge/심층%20가이드-10편-lightgrey)
+![페이지](https://img.shields.io/badge/공개%20페이지-141개-lightgrey)
+![가이드](https://img.shields.io/badge/심층%20가이드-15편-lightgrey)
 ![계산기](https://img.shields.io/badge/계산기-12종-lightgrey)
 
 ---
@@ -68,7 +68,7 @@
 
 ---
 
-## 3. 심층 가이드 10편
+## 3. 심층 가이드 15편
 
 계산 공식과 실제 숫자 표로 정리한 글입니다. 각 글은 관련 계산기와 연결됩니다.
 
@@ -84,6 +84,11 @@
 | 대출 상환방식 | 3억·4.5%·10년, 원금균등이 504만원 적게 | [읽기](https://moneycodi.com/guide/loan-repay/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 공모주 청약 | 균등배정·증거금 50%·환불 D+2 | [읽기](https://moneycodi.com/guide/ipo-guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 알뜰폰 24개월 실부담 | 월 3,300원 요금제도 24개월엔 490,600원 | [읽기](https://moneycodi.com/guide/mvno-guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 금융소득종합과세 | 연 2,000만원 초과분 합산, 3.0%면 원금 6억 6,666만원부터 | [읽기](https://moneycodi.com/guide/financial-income-tax/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| ISA vs 예금 | 1억·3.5%·3년이면 ISA가 390,500원 더 남음 | [읽기](https://moneycodi.com/guide/isa-vs-deposit/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 전세보증금 안전 확인 | HUG 보증은 주택가격 90%·선순위 60% | [읽기](https://moneycodi.com/guide/jeonse-safety/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 연말정산 미리보기 | 총급여 5,000만·신용 900만+체크 700만 → 공제 2,400,000원 | [읽기](https://moneycodi.com/guide/yearend-tax/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 생애최초 주택 구입 | 취득세 12억 이하 200만원 감면, 3억·4.5%·30년 월 1,520,056원 | [읽기](https://moneycodi.com/guide/first-home-loan/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 
 전체 목록: [moneycodi.com/guide](https://moneycodi.com/guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link)
 
