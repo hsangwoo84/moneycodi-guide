@@ -4,8 +4,8 @@
 > 서버비 0원으로 돌아가고, 설치하면 앱처럼 열립니다. → **[moneycodi.com](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)**
 
 [![사이트](https://img.shields.io/badge/moneycodi.com-무료·회원가입%20없음-2f6f4e)](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)
-![페이지](https://img.shields.io/badge/공개%20페이지-141개-lightgrey)
-![가이드](https://img.shields.io/badge/심층%20가이드-15편-lightgrey)
+![페이지](https://img.shields.io/badge/공개%20페이지-152개-lightgrey)
+![가이드](https://img.shields.io/badge/심층%20가이드-25편-lightgrey)
 ![계산기](https://img.shields.io/badge/계산기-12종-lightgrey)
 
 ---
@@ -68,7 +68,28 @@
 
 ---
 
-## 3. 심층 가이드 15편
+## 3. 알뜰폰 조건별 비교 · 주간 결산
+
+알뜰폰은 “할인가”가 아니라 **24개월 실부담**으로 봐야 순위가 맞습니다. 2026년 12월 6일 수집 기준 14개 사업자 1,821개 요금제입니다.
+
+| 구간 | 요금제 수 | 24개월 월평균 최저 | 고를 때 기준 | 링크 |
+|---|---|---|---|---|
+| 전체 | 1,821개 | 1,490원 | 망·데이터 구간으로 먼저 좁히기 | [순위 보기](https://moneycodi.com/mvno/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+| 데이터 무제한 | 18개 | 20,909원 | 소진 후 QoS 1·3·5·10Mbps | [무제한 비교](https://moneycodi.com/mvno/unlimited/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+| 월 5,000원 이하 | 52개 | 10원 (중간값 2,979원) | 할인 15개는 5~24개월 뒤 인상 | [초저가 비교](https://moneycodi.com/mvno/under-5000/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+
+- **계산식**: 24개월 실부담 = 할인가 × 할인 개월 + 정상가 × 남은 개월. 월 3,300원 요금제의 할인이 6개월이면 490,600원이 됩니다.
+- **전체 글**: [알뜰폰 24개월 실부담 비교 — 월 1,490원부터 무제한까지](https://hsangwoo84.github.io/moneycodi-guide/mvno-24months/)
+
+### 주간 결산 `/weekly/`
+
+매주 월요일 갱신되는 한 화면 요약입니다. 이번 주(12월 1주) 기준 알뜰폰 24개월 실부담 최저 **월평균 1,490원**(24개월 35,760원), 정기예금 최고 금리와 공모주 다음 청약 일정은 **조회 시점**에 금감원 공시·청약홈 공고를 읽어 채웁니다.
+
+→ [이번 주 주간 결산 보기](https://moneycodi.com/weekly/?utm_source=github&utm_medium=referral&utm_campaign=weekly&utm_content=inline_link)
+
+---
+
+## 4. 심층 가이드 25편
 
 계산 공식과 실제 숫자 표로 정리한 글입니다. 각 글은 관련 계산기와 연결됩니다.
 
@@ -89,12 +110,22 @@
 | 전세보증금 안전 확인 | HUG 보증은 주택가격 90%·선순위 60% | [읽기](https://moneycodi.com/guide/jeonse-safety/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 연말정산 미리보기 | 총급여 5,000만·신용 900만+체크 700만 → 공제 2,400,000원 | [읽기](https://moneycodi.com/guide/yearend-tax/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 생애최초 주택 구입 | 취득세 12억 이하 200만원 감면, 3억·4.5%·30년 월 1,520,056원 | [읽기](https://moneycodi.com/guide/first-home-loan/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 비상금 파킹통장 vs CMA vs 예금 | 1,000만원 3개월이면 14,805원 차이 | [읽기](https://moneycodi.com/guide/emergency-fund/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 예금자보호 1억원·분산 예치 | 1억원·연 3.7%면 원금 96,430,000원이 한도 | [읽기](https://moneycodi.com/guide/deposit-protect/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 신용점수와 대출 금리 | 3,000만원 1년이면 97만원 차이 | [읽기](https://moneycodi.com/guide/credit-score/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| DSR 40%·스트레스 DSR 한도 | 연봉 5,000만 수도권 2억 3,836만·지방 3억 182만 | [읽기](https://moneycodi.com/guide/loan-dsr/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 신혼부부·생애최초·다자녀 특별공급 | 3인 이하 맞벌이 120%면 월 9,040,516원 | [읽기](https://moneycodi.com/guide/special-supply/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 주택연금 | 70세·5억원이면 월 1,539,000원 | [읽기](https://moneycodi.com/guide/housing-pension/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 1세대 1주택 양도세 비과세 | 양도 15억·차익 5억이면 과세는 1억원 | [읽기](https://moneycodi.com/guide/apt-tax-save/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 카드 소득공제 황금 비율 | 총급여 5,000만·2,000만 사용이면 공제 2,250,000원 | [읽기](https://moneycodi.com/guide/card-deduction/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 성과급·상여금 실수령액 | 성과급 500만원이면 실수령 3,769,554원 증가 | [읽기](https://moneycodi.com/guide/salary-bonus/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
+| 알뜰폰 로밍·eSIM·듀얼심 | 5일 여행 55,000원 · 종량 281,500원 | [읽기](https://moneycodi.com/guide/mvno-roaming/?utm_source=github&utm_medium=referral&utm_campaign=20261206_guide-25&utm_content=inline_link) |
 
 전체 목록: [moneycodi.com/guide](https://moneycodi.com/guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link)
 
 ---
 
-## 4. 만든 방식 (서버비 0원)
+## 5. 만든 방식 (서버비 0원)
 
 | 구성 | 선택 | 이유 |
 |---|---|---|
@@ -112,7 +143,7 @@
 
 ---
 
-## 5. 데이터 출처와 갱신
+## 6. 데이터 출처와 갱신
 
 | 데이터 | 출처 | 갱신 |
 |---|---|---|
@@ -125,7 +156,7 @@
 
 ---
 
-## 6. 앱처럼 설치하기
+## 7. 앱처럼 설치하기
 
 - **Android·데스크톱 Chrome**: 주소창 오른쪽 설치 아이콘 또는 하단 설치 배너 → "설치"
 - **iPhone Safari**: 공유 → "홈 화면에 추가"
@@ -133,7 +164,7 @@
 
 ---
 
-## 7. 이런 분께
+## 8. 이런 분께
 
 - 예금 만기 전에 "지금 갈아타면 얼마 남나"를 계산하려는 분
 - 알뜰폰 광고의 "월 3,300원"이 6개월 뒤 얼마가 되는지 확인하려는 분
@@ -143,12 +174,28 @@
 
 ---
 
-## 8. 한계 (먼저 밝힙니다)
+## 9. 한계 (먼저 밝힙니다)
 
 - 참고용 정보이며 **투자 권유나 금융상품의 판매·중개가 아닙니다.**
 - 금리·공모가·청약 일정은 **조회 시점** 값이고 이후 바뀔 수 있습니다. 계약 전 금융사 공시와 공고문을 확인하세요.
 - 알뜰폰은 사업자 공개 페이지 기준이라 카드·결합 할인 등 개인 조건은 반영되지 않습니다.
 - 세율·보험료율은 연도 기준을 표기하며, 법령 개정 시 달라집니다.
+
+---
+
+## 10. 자주 묻는 질문
+
+**Q. 가장 싼 알뜰폰 요금제는 얼마인가요?**
+2026년 12월 6일 수집 기준 1,821개 중 24개월 월평균 최저는 1,490원(24개월 총액 35,760원)입니다. 월 5,000원 이하 52개만 보면 최저 10원·중간값 2,979원입니다.
+
+**Q. 데이터 무제한은 얼마부터 있나요?**
+QoS 1~10Mbps 무제한 18개 중 24개월 월평균 최저는 20,909원입니다. 속도(1·3·5·10Mbps)와 할인 종료 후 요금을 함께 보세요.
+
+**Q. 금리 표를 어제 기준으로 볼 수 있나요?**
+아니요. 금감원 공시 데이터는 저장 조건이 있어 화면을 열 때마다 새로 불러오고, 기준 시각만 표시합니다.
+
+**Q. 회원가입이 필요한가요?**
+전부 회원가입 없이 열립니다. 계산 조건은 브라우저에만 저장됩니다.
 
 ---
 
