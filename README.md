@@ -34,6 +34,22 @@
 | 코인·시세 | 비트코인·이더리움 김치프리미엄, 환율, 코스피·나스닥 | [투자·시세](https://moneycodi.com/coin/?utm_source=github&utm_medium=referral&utm_campaign=coin&utm_content=inline_link) |
 | 금융 뉴스 | 평일 아침 3줄 브리핑 + RSS | [뉴스](https://moneycodi.com/news/?utm_source=github&utm_medium=referral&utm_campaign=news&utm_content=inline_link) |
 | 회사 연봉 | 전국 552,864개 사업장 평균연봉 + 내 연봉 티어·상위 % | [연봉 조회](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=inline_link) |
+| 내 순자산 티어 (신규) | 가계금융복지조사 2026으로 전국 가구 상위 %·동년배 중앙값 대비 배수, 결과 카드 | [순자산 티어](https://moneycodi.com/calc/wealth-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_wealth-tier&utm_content=inline_link) |
+| 통신비 낭비 진단 (신규) | 내 요금 vs 1,975개 중 맞춤 TOP 3 · 24개월 차이 금액·절약 영수증 카드 | [낭비 진단](https://moneycodi.com/calc/mvno-save/?utm_source=github&utm_medium=referral&utm_campaign=calc_mvno-save&utm_content=inline_link) |
+
+---
+
+## 1-B. 공유되도록 만든 도구 3종 (2026-12 신규)
+
+결과가 이미지·링크로 남아 스스로 퍼지는 도구입니다. 회원가입 없이 열립니다.
+
+| 도구 | 무엇을 보여 주나 | 바로가기 |
+|---|---|---|
+| 내 연봉 티어 | 국세청 신고 2,102만 명 분포에서 상위 %·티어·2026년 월 실수령액. 회사명을 넣으면 55만 사업장 평균연봉과 나란히 비교 | [salary-tier](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_salary-tier&utm_content=inline_link) |
+| 내 순자산 티어 | 가계금융복지조사 2026(2026-03-31 기준)로 전국 가구 상위 %·티어·동년배 중앙값 대비 배수. 1080×1350 결과 카드 저장 | [wealth-tier](https://moneycodi.com/calc/wealth-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_wealth-tier&utm_content=inline_link) |
+| 통신비 낭비 진단 | 지금 내는 통신비·데이터 사용량으로 24개월 차이 금액과 맞춤 TOP 3(사업자 중복 없이). 절약 영수증 카드 저장 | [mvno-save](https://moneycodi.com/calc/mvno-save/?utm_source=github&utm_medium=referral&utm_campaign=calc_mvno-save&utm_content=inline_link) |
+
+조건은 주소에 남기 때문에(`?s=5000`, `?nw=&age=`, `?f=&d=&net=`) 링크를 받은 사람이 같은 화면을 바로 열어 볼 수 있습니다.
 
 ---
 
