@@ -4,9 +4,10 @@
 > 서버비 0원으로 돌아가고, 설치하면 앱처럼 열립니다. → **[moneycodi.com](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)**
 
 [![사이트](https://img.shields.io/badge/moneycodi.com-무료·회원가입%20없음-2f6f4e)](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)
-![페이지](https://img.shields.io/badge/공개%20페이지-152개-lightgrey)
+![페이지](https://img.shields.io/badge/공개%20페이지-153개-lightgrey)
 ![가이드](https://img.shields.io/badge/심층%20가이드-25편-lightgrey)
 ![계산기](https://img.shields.io/badge/계산기-12종-lightgrey)
+![회사](https://img.shields.io/badge/연봉조회-55만%20사업장-lightgrey)
 
 ---
 
@@ -32,6 +33,7 @@
 | 공모주 | 이번 주 청약 일정·희망 공모가·주관사 | [공모주](https://moneycodi.com/ipo/?utm_source=github&utm_medium=referral&utm_campaign=ipo&utm_content=inline_link) |
 | 코인·시세 | 비트코인·이더리움 김치프리미엄, 환율, 코스피·나스닥 | [투자·시세](https://moneycodi.com/coin/?utm_source=github&utm_medium=referral&utm_campaign=coin&utm_content=inline_link) |
 | 금융 뉴스 | 평일 아침 3줄 브리핑 + RSS | [뉴스](https://moneycodi.com/news/?utm_source=github&utm_medium=referral&utm_campaign=news&utm_content=inline_link) |
+| 회사 연봉 | 전국 552,864개 사업장 평균연봉 + 내 연봉 티어·상위 % | [연봉 조회](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=inline_link) |
 
 ---
 
@@ -65,6 +67,33 @@
 - 공모가 2만원 × 10주 → **증거금 100,000원** (50% 기준)
 
 > 위 값은 계산 공식을 보여 주기 위한 예시입니다. 실제 가입·계약 조건은 금융사 공시와 약관을 확인하세요.
+
+---
+
+## 2-B. 전국 사업장 평균연봉 조회 (2026-12 신규)
+
+상장사 109곳만 보던 회사 연봉 조회를 **전국 552,864개 사업장**으로 넓혔습니다. 국민연금공단이 매월 공개하는 「국민연금 가입 사업장 내역」(가입자 3인 이상 법인·10인 이상 개인사업장, 2026년 10월 신고분)을 보험료율로 역산합니다.
+
+**추정식**: 1인 평균 기준소득월액 = 당월고지금액 ÷ 보험료율(2026년 **9.5%**) ÷ 가입자 수 → 추정 연봉 = × 12
+
+| 규모 | 사업장 수 | 평균 추정연봉 | 중위 |
+|---|---|---|---|
+| 3~9인 | 339,163곳 | 3,922만원 | 3,779만원 |
+| 10~49인 | 185,106곳 | 4,092만원 | 3,983만원 |
+| 50~299인 | 25,226곳 | 4,725만원 | 4,576만원 |
+| 300~999인 | 2,600곳 | 5,321만원 | 5,413만원 |
+| 1,000인 이상 | 769곳 | 6,008만원 | 6,029만원 |
+
+| 업종(대분류) | 사업장 수 | 평균 추정연봉 |
+|---|---|---|
+| 금융·보험 | 5,415곳 | 6,593만원 |
+| 제조업 | 92,482곳 | 5,461만원 |
+| 정보통신 | 15,068곳 | 4,867만원 |
+| 숙박·음식 | 15,976곳 | 3,527만원 |
+
+- **상한 주의**: 국민연금 기준소득월액 상한이 659만원(2026.7~2027.6)이라, 상한에 걸린 952곳은 **7,908만원 이상**으로 표시합니다. 상장사는 DART 사업보고서 실측값을 대표 숫자로 함께 보여 줍니다(삼성전자 1억 5,800만원 / 국민연금 추정 7,824만원).
+- **전체 글**: [내 연봉 상위 몇 %일까 — 전국 55만 사업장 평균연봉 조회](https://hsangwoo84.github.io/moneycodi-guide/salary-tier/)
+- **바로 조회**: [내 연봉 티어 · 회사 평균연봉](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=inline_link)
 
 ---
 

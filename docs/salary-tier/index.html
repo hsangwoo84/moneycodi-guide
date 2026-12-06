@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 연봉 상위 몇 %일까 — 전국 55만 사업장 평균연봉 조회 (2026) | 머니코디</title>
+<meta name="description" content="국세청 근로소득 통계 2,102만 명으로 내 연봉 상위 %를 계산하고, 국민연금에 신고된 전국 552,864개 사업장의 평균연봉을 조회합니다. 규모별·업종별 평균, 국민연금 상한 659만원 때문에 생기는 한계까지 정리.">
+<link rel="canonical" href="https://moneycodi.com/calc/salary-tier/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="내 연봉 상위 몇 %일까 — 전국 55만 사업장 평균연봉 조회 (2026)">
+<meta property="og:description" content="국세청 2,102만 명 통계 + 국민연금 신고 552,864개 사업장. 내 연봉 티어와 우리 회사 평균연봉을 한 화면에서.">
+<meta property="og:url" content="https://hsangwoo84.github.io/moneycodi-guide/salary-tier/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "내 연봉이 상위 몇 %인지 어떻게 계산하나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "국세청 국세통계연보 2025년판의 2024년 귀속 근로소득 연말정산 신고분(신고 인원 21,020,286명)을 씁니다. 입력한 총급여보다 많이 받는 사람 수를 전체 신고 인원으로 나눈 값이 상위 %입니다. 구간 안의 개인별 금액은 공개되지 않아 구간 안에서 고르게 퍼져 있다고 보고 보간합니다."}},
+    {"@type": "Question", "name": "회사 평균연봉은 어디서 가져오나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "상장사는 금융감독원 전자공시(DART) 사업보고서 ‘직원 등의 현황’의 1인평균 급여액을 실측값으로 씁니다. 나머지 전국 사업장은 국민연금공단이 매월 공개하는 「국민연금 가입 사업장 내역」의 당월고지금액을 보험료율(2026년 9.5%)과 가입자 수로 나눠 추정합니다."}},
+    {"@type": "Question", "name": "왜 큰 회사 연봉이 실제보다 낮게 나오나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "국민연금 기준소득월액에 상한이 있기 때문입니다. 2026년 7월~2027년 6월 상한은 659만원으로, 월급이 그보다 많아도 국민연금은 659만원까지만 매겨집니다. 그래서 상한에 걸린 952개 사업장은 ‘7,908만원 이상’(659만원 × 12개월)으로 표시합니다."}},
+    {"@type": "Question", "name": "전국 모든 회사가 조회되나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "국민연금 가입 사업장 내역은 가입자 3인 이상 법인사업장과 10인 이상 개인사업장을 제공합니다. 1~2인 사업장은 원천 자료에 없어 조회되지 않습니다. 2026년 10월 신고분 기준 552,864개 사업장입니다."}},
+    {"@type": "Question", "name": "숫자는 언제 기준인가요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "국민연금 자료는 2026년 10월 신고분(2026년 12월 6일 기준 화면 반영), 국세청 통계는 2024년 귀속분입니다. 국민연금 자료는 매월, 국세청 통계는 연 1회 갱신됩니다."}}
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; background:#fbfbf9; color:#1d1d1b; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; line-height:1.75; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.85rem; line-height:1.35; letter-spacing:-0.02em; margin: 0 0 12px; }
+  .lede { color:#4a4a46; font-size:1.02rem; margin: 0 0 8px; }
+  .meta { color:#77776f; font-size:.88rem; margin: 18px 0 36px; }
+  h2 { font-size: 1.25rem; margin: 44px 0 10px; padding-top: 8px; border-top:1px solid #e6e6df; }
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.2rem; }
+  li { margin: 6px 0; }
+  table { width:100%; border-collapse: collapse; margin: 14px 0 18px; font-size:.94rem; }
+  th, td { border-bottom:1px solid #e6e6df; padding:9px 8px; text-align:left; vertical-align:top; }
+  th { background:#f2f2ec; font-weight:600; }
+  .num { font-variant-numeric: tabular-nums; white-space:nowrap; }
+  a { color:#1d6b45; }
+  .cta { display:block; margin: 28px 0; padding:18px 20px; border:1px solid #cfe3d6; border-radius:12px; background:#f4faf6; text-decoration:none; color:#15452e; }
+  .cta strong { display:block; font-size:1.05rem; margin-bottom:4px; }
+  blockquote { margin: 18px 0; padding: 12px 16px; border-left: 3px solid #cfe3d6; background:#f7f7f2; color:#3d3d39; }
+  .note { color:#6b6b64; font-size:.9rem; }
+  footer { margin-top: 56px; padding-top: 20px; border-top:1px solid #e6e6df; color:#77776f; font-size:.88rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>내 연봉 상위 몇 %일까 — 전국 55만 사업장 평균연봉 조회 (2026)</h1>
+  <p class="lede">내 연봉이 전국에서 상위 몇 %인지, 우리 회사 평균연봉이 얼마인지를 한 화면에서 확인합니다. 국세청 근로소득 통계 2,102만 명과 국민연금에 신고된 전국 55만 2,864개 사업장을 붙였습니다.</p>
+  <p class="meta">2026년 12월 6일 · 머니코디(moneycodi.com)</p>
+
+  <blockquote>
+    <p><strong>이번 숫자 (2026-12-06 기준)</strong></p>
+    <ul>
+      <li>국세청 신고 근로자 <strong>21,020,286명</strong> · 중위 총급여 <strong>3,423만원</strong> · 상위 10% <strong>9,081만원</strong></li>
+      <li>국민연금 신고 사업장 <strong>552,864곳</strong> · 가입자 <strong>11,597,244명</strong> (2026년 10월 신고분)</li>
+      <li>상장사 <strong>109곳</strong>은 사업보고서 실측값 병기 — 삼성전자 1억 5,800만원 / 국민연금 추정 7,824만원</li>
+    </ul>
+  </blockquote>
+
+  <a class="cta" href="https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=hero_cta">
+    <strong>머니코디에서 내 연봉 티어 · 우리 회사 평균연봉 조회하기 →</strong>
+    연봉을 넣으면 티어·상위 %·실수령액이 나오고, 회사명을 넣으면 전국 사업장 평균연봉과 비교됩니다. 회원가입 없이 무료.
+  </a>
+
+  <h2>1. 결론부터: 두 가지 숫자를 같이 봐야 합니다</h2>
+  <ul>
+    <li><strong>국세청 통계</strong>는 “대한민국 근로자 전체” 안에서 내 위치를 보여 줍니다. 신고 인원 21,020,286명 기준 중위 3,423만원, 상위 10% 9,081만원, 상위 1% 1억 9,914만원입니다.</li>
+    <li><strong>국민연금 신고 자료</strong>는 “회사별 수준”을 보여 줍니다. 가입자 3인 이상 법인·10인 이상 개인사업장 552,864곳의 당월 고지금액으로 1인 평균연봉을 추정합니다.</li>
+  </ul>
+  <p>둘을 붙이면 “내가 전국에서 어디쯤인지”와 “우리 회사가 어디쯤인지”를 같은 화면에서 볼 수 있습니다.</p>
+
+  <h2>2. 상위 % 기준표 (2024년 귀속 국세청 통계)</h2>
+  <table>
+    <thead><tr><th>위치</th><th class="num">총급여 경계</th></tr></thead>
+    <tbody>
+      <tr><td>중위(상위 50%)</td><td class="num">3,423만원</td></tr>
+      <tr><td>상위 20%</td><td class="num">6,558만원</td></tr>
+      <tr><td>상위 10%</td><td class="num">9,081만원</td></tr>
+      <tr><td>상위 1%</td><td class="num">1억 9,914만원</td></tr>
+      <tr><td>전체 평균</td><td class="num">4,488만원</td></tr>
+    </tbody>
+  </table>
+  <p class="note">이 통계에는 연중 입사·퇴사자, 단시간 근로자, 결정세액 0원인 면세자(32.3%)가 함께 들어 있어 중위값이 체감보다 낮습니다. 국세청도 이 표를 개인 급여 수준의 지표로 쓰기 곤란하다고 밝히고 있습니다.</p>
+
+  <h2>3. 회사 평균연봉 추정식</h2>
+  <p><strong>1인 평균 기준소득월액 = 당월고지금액 ÷ 보험료율 ÷ 가입자 수</strong><br>
+  <strong>추정 평균연봉 = 1인 평균 기준소득월액 × 12</strong></p>
+  <ul>
+    <li>2026년 국민연금 보험료율은 <strong>9.5%</strong>(사업주 4.75% + 근로자 4.75%)입니다. 2025년까지 9%였고 2026년부터 매년 0.5%p씩 올라 2033년 13%가 됩니다.</li>
+    <li>예: 가입자 652명, 당월고지금액 2억 6,029만원 → 1인 월 약 420만원 → 연 <strong>5,043만원</strong> (서울 금천구 응용 소프트웨어 개발업).</li>
+    <li>상한 659만원(2026.7~2027.6)에 걸린 사업장 952곳은 <strong>7,908만원 이상</strong>으로 표시합니다.</li>
+  </ul>
+  <p class="note">상장사는 금융감독원 전자공시(DART) 사업보고서의 1인평균 급여액이 있으면 그 값을 대표 숫자로 씁니다. 삼성전자는 사업보고서 1억 5,800만원, 국민연금 추정 7,824만원입니다.</p>
+
+  <h2>4. 규모별·업종별 평균 (국민연금 신고 기준)</h2>
+  <h3>규모별</h3>
+  <table>
+    <thead><tr><th>규모</th><th class="num">사업장</th><th class="num">평균 추정연봉</th><th class="num">중위</th></tr></thead>
+    <tbody>
+      <tr><td>3~9인</td><td class="num">339,163곳</td><td class="num">3,922만원</td><td class="num">3,779만원</td></tr>
+      <tr><td>10~49인</td><td class="num">185,106곳</td><td class="num">4,092만원</td><td class="num">3,983만원</td></tr>
+      <tr><td>50~299인</td><td class="num">25,226곳</td><td class="num">4,725만원</td><td class="num">4,576만원</td></tr>
+      <tr><td>300~999인</td><td class="num">2,600곳</td><td class="num">5,321만원</td><td class="num">5,413만원</td></tr>
+      <tr><td>1,000인 이상</td><td class="num">769곳</td><td class="num">6,008만원</td><td class="num">6,029만원</td></tr>
+    </tbody>
+  </table>
+  <h3>업종별 (대분류, 30곳 이상)</h3>
+  <table>
+    <thead><tr><th>업종</th><th class="num">사업장</th><th class="num">평균 추정연봉</th></tr></thead>
+    <tbody>
+      <tr><td>금융·보험</td><td class="num">5,415곳</td><td class="num">6,593만원</td></tr>
+      <tr><td>제조업</td><td class="num">92,482곳</td><td class="num">5,461만원</td></tr>
+      <tr><td>전기·가스·수도</td><td class="num">7,523곳</td><td class="num">5,432만원</td></tr>
+      <tr><td>도소매</td><td class="num">81,542곳</td><td class="num">4,921만원</td></tr>
+      <tr><td>정보통신</td><td class="num">15,068곳</td><td class="num">4,867만원</td></tr>
+      <tr><td>숙박·음식</td><td class="num">15,976곳</td><td class="num">3,527만원</td></tr>
+      <tr><td>교육</td><td class="num">4,837곳</td><td class="num">3,327만원</td></tr>
+      <tr><td>수리·개인서비스</td><td class="num">509곳</td><td class="num">2,885만원</td></tr>
+    </tbody>
+  </table>
+  <p>업종 격차보다 <strong>규모 격차</strong>가 더 또렷합니다. 1,000인 이상 사업장 평균은 3~9인 사업장의 1.5배이고, 금융·보험과 수리·개인서비스의 차이는 2.3배입니다.</p>
+
+  <h2>5. 읽을 때 주의할 점</h2>
+  <ol>
+    <li><strong>국민연금 신고 기준 추정값입니다.</strong> 신고 소득을 보험료율로 역산한 값이라 실제 평균 급여와 차이가 날 수 있습니다.</li>
+    <li><strong>상한 659만원에 걸리면 낮게 보입니다.</strong> 연봉 8,000만원 이상이 많은 회사는 실제보다 낮게 나옵니다.</li>
+    <li><strong>1~2인 사업장은 없습니다.</strong> 원천 자료의 제공 범위가 가입자 3인 이상 법인·10인 이상 개인사업장입니다.</li>
+    <li><strong>가입자 수는 고지 인원 기준입니다.</strong> 퇴사자·납부예외자는 빠져 있어 직원 수와 다를 수 있습니다.</li>
+  </ol>
+
+  <h2>6. 자주 묻는 질문</h2>
+  <h3>내 연봉이 상위 몇 %인지 어떻게 계산하나요?</h3>
+  <p>국세청 국세통계연보 2025년판의 2024년 귀속 근로소득 연말정산 신고분(21,020,286명)을 씁니다. 입력한 총급여보다 많이 받는 사람 수를 전체 인원으로 나눈 값이 상위 %입니다.</p>
+  <h3>회사 평균연봉은 어디서 가져오나요?</h3>
+  <p>상장사는 금융감독원 전자공시(DART) 사업보고서의 1인평균 급여액, 나머지는 국민연금공단의 「국민연금 가입 사업장 내역」 당월고지금액으로 추정합니다.</p>
+  <h3>왜 큰 회사 연봉이 실제보다 낮게 나오나요?</h3>
+  <p>국민연금 기준소득월액 상한이 659만원이라, 그 이상 소득은 고지금액에 반영되지 않습니다. 상한에 걸린 사업장은 7,908만원 이상으로 표시합니다.</p>
+  <h3>전국 모든 회사가 조회되나요?</h3>
+  <p>가입자 3인 이상 법인·10인 이상 개인사업장이 대상입니다. 1~2인 사업장은 원천 자료에 없습니다. 2026년 10월 신고분 기준 552,864곳입니다.</p>
+  <h3>숫자는 언제 기준인가요?</h3>
+  <p>국민연금 자료는 2026년 10월 신고분, 국세청 통계는 2024년 귀속분입니다. 국민연금은 매월, 국세청은 연 1회 갱신됩니다.</p>
+
+  <a class="cta" href="https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=footer_cta">
+    <strong>머니코디 — 예적금·알뜰폰·청약·대출을 숫자로 비교</strong>
+    55만 사업장 연봉 조회와 연봉 티어, 예적금 금리, 알뜰폰 요금제를 한곳에서. 회원가입 없이 무료.
+  </a>
+
+  <footer>
+    <p>이 글은 참고용 정보이며 투자 권유나 재무 자문이 아닙니다. 연봉 추정값은 국민연금 신고 자료를 보험료율로 역산한 값으로, 실제 급여와 차이가 있을 수 있습니다.</p>
+    <p>© 2026 머니코디 · <a href="https://github.com/hsangwoo84/moneycodi-guide">GitHub 저장소</a> · <a href="https://moneycodi.com/guide/">심층 가이드 25편</a></p>
+  </footer>
+</main>
+</body>
+</html>
