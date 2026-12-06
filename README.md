@@ -28,7 +28,7 @@
 | 기능 | 무엇을 보여 주나 | 링크 |
 |---|---|---|
 | 금리 비교 | 예금·적금·신용대출·주담대·전세대출을 기간·권역별로. 금융감독원 「금융상품통합비교공시」를 **조회 시점에** 불러옵니다 | [금리 순위](https://moneycodi.com/rates/?utm_source=github&utm_medium=referral&utm_campaign=rates&utm_content=inline_link) |
-| 알뜰폰 | 14개 사업자 공개 요금제 1,822건을 매일 07시대에 수집해, **24개월 실부담**이 낮은 순으로 | [알뜰폰 비교](https://moneycodi.com/mvno/?utm_source=github&utm_medium=referral&utm_campaign=mvno&utm_content=inline_link) |
+| 알뜰폰 | 17개 사업자 공개 요금제 **1,975건**을 매일 수집해, 조건별 필터(월 5천원 이하 153개·무제한 47개·평생할인 132개)와 **24개월 실부담**으로 | [알뜰폰 비교](https://moneycodi.com/mvno/?utm_source=github&utm_medium=referral&utm_campaign=mvno&utm_content=inline_link) |
 | 아파트 청약 | 청약홈 공고 기준 분양 일정·자격·가점 | [청약 일정](https://moneycodi.com/apt/?utm_source=github&utm_medium=referral&utm_campaign=apt&utm_content=inline_link) |
 | 공모주 | 이번 주 청약 일정·희망 공모가·주관사 | [공모주](https://moneycodi.com/ipo/?utm_source=github&utm_medium=referral&utm_campaign=ipo&utm_content=inline_link) |
 | 코인·시세 | 비트코인·이더리움 김치프리미엄, 환율, 코스피·나스닥 | [투자·시세](https://moneycodi.com/coin/?utm_source=github&utm_medium=referral&utm_campaign=coin&utm_content=inline_link) |
@@ -99,16 +99,17 @@
 
 ## 3. 알뜰폰 조건별 비교 · 주간 결산
 
-알뜰폰은 “할인가”가 아니라 **24개월 실부담**으로 봐야 순위가 맞습니다. 2026년 12월 6일 수집 기준 14개 사업자 1,821개 요금제입니다.
+알뜰폰은 “할인가”가 아니라 **24개월 실부담**으로 봐야 순위가 맞습니다. 2026년 12월 6일 21:31 수집 기준 **17개 사업자 1,975개** 요금제입니다(망별 LG U+ 861·SKT 561·KT 553).
 
 | 구간 | 요금제 수 | 24개월 월평균 최저 | 고를 때 기준 | 링크 |
 |---|---|---|---|---|
-| 전체 | 1,821개 | 1,490원 | 망·데이터 구간으로 먼저 좁히기 | [순위 보기](https://moneycodi.com/mvno/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
-| 데이터 무제한 | 18개 | 20,909원 | 소진 후 QoS 1·3·5·10Mbps | [무제한 비교](https://moneycodi.com/mvno/unlimited/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
-| 월 5,000원 이하 | 52개 | 10원 (중간값 2,979원) | 할인 15개는 5~24개월 뒤 인상 | [초저가 비교](https://moneycodi.com/mvno/under-5000/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+| 전체 | 1,975개 | 1,490원 | 망·데이터 구간으로 먼저 좁히기 | [순위 보기](https://moneycodi.com/mvno/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+| 데이터 무제한 | 47개 | 20,909원 (중간값 29,900원) | 소진 후 QoS 1·3·5·10Mbps | [무제한 비교](https://moneycodi.com/mvno/unlimited/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
+| 월 5,000원 이하 | 153개 | 10원 (중간값 3,900원) | 할인형 67개는 5~24개월 뒤 3,300~41,800원 | [초저가 비교](https://moneycodi.com/mvno/under-5000/?utm_source=github&utm_medium=referral&utm_campaign=20261206_mvno-24months&utm_content=inline_link) |
 
-- **계산식**: 24개월 실부담 = 할인가 × 할인 개월 + 정상가 × 남은 개월. 월 3,300원 요금제의 할인이 6개월이면 490,600원이 됩니다.
-- **전체 글**: [알뜰폰 24개월 실부담 비교 — 월 1,490원부터 무제한까지](https://hsangwoo84.github.io/moneycodi-guide/mvno-24months/)
+- **할인 유형**(대표 329개): 평생할인 132개 · 기간할인 118개 · 할인 없음 79개. 기간할인은 할인 종료 후 요금이 중간값 **3.7배**로 오릅니다.
+- **계산식**: 24개월 실부담 = 할인가 × 할인 개월 + 정상가 × 남은 개월. 월 3,300원 요금제의 할인이 6개월이면 3,300×6 + 27,500×18 = **514,800원**(월평균 21,450원)입니다.
+- **전체 글**: [알뜰폰 1,975개 조건별 비교 — 월 5천원 이하 153개, 평생할인 132개](https://hsangwoo84.github.io/moneycodi-guide/mvno-1975/) · [알뜰폰 24개월 실부담 비교](https://hsangwoo84.github.io/moneycodi-guide/mvno-24months/)
 
 ### 주간 결산 `/weekly/`
 
@@ -133,7 +134,7 @@
 | 전월세 전환율 | 2억 차액·월세 50만원 = 3.0% | [읽기](https://moneycodi.com/guide/jeonse-rent/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 대출 상환방식 | 3억·4.5%·10년, 원금균등이 504만원 적게 | [읽기](https://moneycodi.com/guide/loan-repay/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 공모주 청약 | 균등배정·증거금 50%·환불 D+2 | [읽기](https://moneycodi.com/guide/ipo-guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
-| 알뜰폰 24개월 실부담 | 월 3,300원 요금제도 24개월엔 490,600원 | [읽기](https://moneycodi.com/guide/mvno-guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
+| 알뜰폰 24개월 실부담 | 월 3,300원 요금제도 24개월엔 514,800원 | [읽기](https://moneycodi.com/guide/mvno-guide/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 금융소득종합과세 | 연 2,000만원 초과분 합산, 3.0%면 원금 6억 6,666만원부터 | [읽기](https://moneycodi.com/guide/financial-income-tax/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | ISA vs 예금 | 1억·3.5%·3년이면 ISA가 390,500원 더 남음 | [읽기](https://moneycodi.com/guide/isa-vs-deposit/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
 | 전세보증금 안전 확인 | HUG 보증은 주택가격 90%·선순위 60% | [읽기](https://moneycodi.com/guide/jeonse-safety/?utm_source=github&utm_medium=referral&utm_campaign=20261205_open-guide&utm_content=inline_link) |
