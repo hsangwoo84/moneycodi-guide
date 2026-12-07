@@ -46,6 +46,8 @@
 | 도구 | 무엇을 보여 주나 | 바로가기 |
 |---|---|---|
 | 2026 연말정산 13월의 월급 | 총급여·부양가족·신용카드·체크카드·월세·연금저축·IRP·기납부세액 → 예상 환급액과 등급(환급왕~세금 주의보), 항목별 공제 효과, 1080×1350 영수증 카드 | [tax-refund](https://moneycodi.com/calc/tax-refund/?utm_source=github&utm_medium=organic&utm_campaign=tax_refund&utm_content=inline_link) |
+| 프리랜서 3.3% 환급 | 수입·업종(인적용역 8개 고시 경비율)·부양가족·노란우산공제·연금저축 → 5월 종합소득세 환급·추가납부, 3.3% 대비 환급률 등급, 영수증 카드 | [tax-refund?mode=freelancer](https://moneycodi.com/calc/tax-refund/?mode=freelancer&utm_source=github&utm_medium=organic&utm_campaign=calc_tax-refund&utm_content=inline_link) |
+| 대출 갈아타기 절약 | 잔액·현재 금리·남은 기간·상환방식 → 1년 이자 절약, 총 절약, 월 상환액 변화, 중도상환수수료 손익분기. 갈아탈 금리는 금감원 공시 연동 | [loan-switch](https://moneycodi.com/calc/loan-switch/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan-switch&utm_content=inline_link) |
 | 내 연봉 티어 | 국세청 신고 2,102만 명 분포에서 상위 %·티어·2026년 월 실수령액. 회사명을 넣으면 55만 사업장 평균연봉과 나란히 비교 | [salary-tier](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_salary-tier&utm_content=inline_link) |
 | 내 순자산 티어 | 가계금융복지조사 2026(2026-03-31 기준)로 전국 가구 상위 %·티어·동년배 중앙값 대비 배수. 1080×1350 결과 카드 저장 | [wealth-tier](https://moneycodi.com/calc/wealth-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_wealth-tier&utm_content=inline_link) |
 | 통신비 낭비 진단 | 지금 내는 통신비·데이터 사용량으로 24개월 차이 금액과 맞춤 TOP 3(사업자 중복 없이). 절약 영수증 카드 저장 | [mvno-save](https://moneycodi.com/calc/mvno-save/?utm_source=github&utm_medium=referral&utm_campaign=calc_mvno-save&utm_content=inline_link) |
@@ -53,6 +55,8 @@
 조건은 주소에 남기 때문에(`?s=5000`, `?nw=&age=`, `?f=&d=&net=`, `?s=&d=&k=&cr=&ck=&r=&ps=&ir=&t=`) 링크를 받은 사람이 같은 화면을 바로 열어 볼 수 있습니다.
 
 - **연말정산 전체 글**: [2026 연말정산 13월의 월급 — 환급액 계산법과 12월 31일 전 체크리스트](https://hsangwoo84.github.io/moneycodi-guide/tax-refund/) — 카드 공제 105만원 = 173,250원, 연금저축 600만원 더하면 1,163,250원, 총급여별 표·공제율·FAQ
+- **프리랜서 3.3% 전체 글**: [프리랜서 3.3% 종합소득세 환급 — 수입별 환급액과 업종별 단순경비율](https://hsangwoo84.github.io/moneycodi-guide/freelancer-tax/) — 수입 1,200만원 290,048원 환급, 5,300만원 안팎부터 추가납부, 인적용역 8개 경비율·노란우산·연금저축 효과
+- **대출 갈아타기 전체 글**: [대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법](https://hsangwoo84.github.io/moneycodi-guide/loan-switch/) — 3,000만원 1%p면 1년 271,181원, 수수료 14만원이면 본전 6개월, 잔액·상환방식별 표
 - **순자산 티어 전체 글**: [내 순자산은 전국 상위 몇 %? — 2026 가계금융복지조사 표 + 통신비 24개월 낭비 계산법](https://hsangwoo84.github.io/moneycodi-guide/wealth-mvno-save/) — 나이대별 중앙값·10분위 경계 표와 1,975건 통신비 계산법
 
 ---

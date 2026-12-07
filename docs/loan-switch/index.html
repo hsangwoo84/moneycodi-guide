@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법 | 머니코디</title>
+<meta name="description" content="대출 3,000만원을 5.5%에서 4.5%로 1%p 낮추면 1년 이자 271,181원 절약, 중도상환수수료 14만원이면 본전 6개월. 금리 차이별 손익분기 표, 잔액별 절약액, 상환방식 3가지 비교와 갈아타기 판단 순서.">
+<link rel="canonical" href="https://hsangwoo84.github.io/moneycodi-guide/loan-switch/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법">
+<meta property="og:description" content="1%p 낮추면 1년 271,181원(잔액 3,000만원). 수수료 14만원이면 본전 6개월, 0.5%p 차이는 13개월. 잔액별·손익분기·상환방식 표.">
+<meta property="og:url" content="https://hsangwoo84.github.io/moneycodi-guide/loan-switch/">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법",
+      "description": "대출 갈아타기로 1년에 아끼는 이자와 중도상환수수료를 뺀 손익분기 계산법, 잔액별·금리차이별·상환방식별 비교.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "inLanguage": "ko",
+      "author": { "@type": "Organization", "name": "머니코디", "url": "https://moneycodi.com/" },
+      "mainEntityOfPage": "https://hsangwoo84.github.io/moneycodi-guide/loan-switch/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "대출 갈아타기로 1년에 얼마를 아끼나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "1년 절약액은 대략 잔액 × 금리 차이입니다. 잔액 3,000만원을 연 5.5%에서 4.5%로 1%p 낮추면 1년 이자 271,181원, 월 상환액 13,589원이 줄고 남은 4년 전체로는 652,303원을 아낍니다. 잔액 1억원이면 1년 903,936원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "중도상환수수료는 얼마이고 언제 0원이 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "은행권은 보통 연 0.7~1.4%이고, 대출 기간을 3년으로 보아 3년이 지나면 0원입니다. 잔액 3,000만원·0.7% 기준으로 실행 직후 210,000원, 12개월 뒤 140,000원, 24개월 뒤 70,000원, 36개월 뒤 0원입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "수수료를 내고도 이득인지 어떻게 판단하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "수수료를 뺀 손익분기 개월 수와 남은 기간을 비교합니다. 잔액 3,000만원·수수료 140,000원 기준으로 금리를 1%p 낮추면 6개월, 0.5%p 낮추면 13개월에 본전이 됩니다. 남은 기간이 그보다 짧으면 갈아타지 않는 편이 낫습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "상환방식에 따라 절약액이 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "다릅니다. 잔액 3,000만원·5.5%에서 4.5%·남은 4년 기준으로 원리금균등은 총 이자 652,303원, 원금균등은 612,496원, 만기일시는 1,200,000원을 아낍니다. 만기일시는 이자가 붙는 원금이 계속 크기 때문이며, 갈아탈 때 상환방식을 바꿀 수 있는지 금융사에 확인해야 합니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light; }
+  body { margin:0; background:#fbfbf9; color:#1d1d1b; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; line-height:1.75; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.85rem; line-height:1.35; letter-spacing:-0.02em; margin: 0 0 12px; }
+  .lede { color:#4a4a46; font-size:1.02rem; margin: 0 0 8px; }
+  .meta { color:#77776f; font-size:.88rem; margin: 18px 0 36px; }
+  h2 { font-size: 1.25rem; margin: 44px 0 10px; padding-top: 8px; border-top:1px solid #e6e6df; }
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  p, li { font-size: 1rem; }
+  ul, ol { padding-left: 1.2rem; }
+  li { margin: 6px 0; }
+  table { width:100%; border-collapse: collapse; margin: 14px 0 18px; font-size:.94rem; }
+  th, td { border-bottom:1px solid #e6e6df; padding:9px 8px; text-align:left; vertical-align:top; }
+  th { background:#f2f2ec; font-weight:600; }
+  .num { font-variant-numeric: tabular-nums; white-space:nowrap; }
+  a { color:#1d6b45; }
+  .cta { display:block; margin: 28px 0; padding:18px 20px; border:1px solid #cfe3d6; border-radius:12px; background:#f4faf6; text-decoration:none; color:#15452e; }
+  .cta strong { display:block; font-size:1.05rem; margin-bottom:4px; }
+  blockquote { margin: 18px 0; padding: 12px 16px; border-left: 3px solid #cfe3d6; background:#f7f7f2; color:#3d3d39; }
+  .note { color:#6b6b64; font-size:.9rem; }
+  footer { margin-top: 56px; padding-top: 20px; border-top:1px solid #e6e6df; color:#77776f; font-size:.88rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법</h1>
+  <p class="lede">3,000만원을 5.5%에서 4.5%로 1%p 낮추면 1년 이자 271,181원이 줄고 월 상환액은 13,589원 내려갑니다. 그런데 수수료 14만원을 내고 갈아타면 본전까지 6개월, 0.5%p만 낮추면 13개월이 걸립니다. 갈아탈지 판단하는 숫자를 정리했습니다.</p>
+  <p class="meta">2026년 12월 7일 · 머니코디(moneycodi.com)</p>
+
+  <a class="cta" href="https://moneycodi.com/calc/loan-switch/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan-switch&utm_content=hero_cta">
+    <strong>내 대출 갈아타기 절약액 3초 진단 →</strong>
+    잔액·현재 금리·남은 기간·상환방식만 넣으면 1년 절약액, 총 절약, 월 상환액 변화, 수수료 손익분기가 한 화면에 나옵니다. 갈아탈 금리는 금감원 금융상품한눈에 공시에서 실시간으로 채워집니다. 회원가입 없이 무료.
+  </a>
+
+  <h2>1. 결론 숫자 — 1%p는 1년에 27만원, 잔액에 비례합니다</h2>
+  <p>연 5.5% → 4.5%, 남은 4년, 원리금균등, 수수료 0원 가정입니다.</p>
+  <table>
+    <thead><tr><th>대출 잔액</th><th>1년 이자 절약</th><th>현재 월 상환액</th><th>갈아탄 뒤</th><th>월 변화</th></tr></thead>
+    <tbody>
+      <tr><td class="num">1,000만원</td><td class="num">90,394원</td><td class="num">232,565원</td><td class="num">228,035원</td><td class="num">−4,530원</td></tr>
+      <tr><td class="num">3,000만원</td><td class="num">271,181원</td><td class="num">697,694원</td><td class="num">684,105원</td><td class="num">−13,589원</td></tr>
+      <tr><td class="num">5,000만원</td><td class="num">451,969원</td><td class="num">1,162,824원</td><td class="num">1,140,174원</td><td class="num">−22,650원</td></tr>
+      <tr><td class="num">1억원</td><td class="num">903,936원</td><td class="num">2,325,648원</td><td class="num">2,280,349원</td><td class="num">−45,299원</td></tr>
+      <tr><td class="num">2억원</td><td class="num">1,807,872원</td><td class="num">4,651,295원</td><td class="num">4,560,697원</td><td class="num">−90,598원</td></tr>
+    </tbody>
+  </table>
+  <p class="note">1년 절약액은 대략 <strong>잔액 × 금리 차이</strong>입니다. “1%p면 1년 30만원”은 잔액 3,000만원 기준의 이야기입니다.</p>
+
+  <h2>2. 중도상환수수료 — 본전 시점을 바꾸는 변수</h2>
+  <p>갈아타기는 기존 대출을 중도상환하는 일이라 수수료가 붙습니다. 잔액 3,000만원, 수수료율 0.7%, 남은 4년, 실행 12개월 경과(수수료 140,000원) 기준입니다.</p>
+  <table>
+    <thead><tr><th>금리 차이</th><th>1년 이자 절약</th><th>수수료 차감 후 총 절약</th><th>손익분기</th></tr></thead>
+    <tbody>
+      <tr><td class="num">−0.5%p</td><td class="num">135,723원</td><td class="num">187,137원</td><td class="num">13개월</td></tr>
+      <tr><td class="num">−1.0%p</td><td class="num">271,181원</td><td class="num">512,303원</td><td class="num">6개월</td></tr>
+      <tr><td class="num">−1.5%p</td><td class="num">406,369원</td><td class="num">835,486원</td><td class="num">4개월</td></tr>
+      <tr><td class="num">−2.0%p</td><td class="num">541,285원</td><td class="num">1,156,680원</td><td class="num">3개월</td></tr>
+    </tbody>
+  </table>
+  <p><strong>0.5%p 차이로 갈아타려면 남은 기간이 최소 1년은 넘어야</strong> 본전을 뽑습니다. 총 절약은 남은 4년 전체의 이자 차이에서 수수료를 뺀 금액입니다.</p>
+
+  <h2>3. 수수료는 3년이 지나면 0원입니다</h2>
+  <p>수수료 = 중도상환금액 × 수수료율 × (남은 기간 ÷ 대출 기간). 은행권은 대출 기간을 3년으로 봅니다. 잔액 3,000만원·0.7% 기준입니다.</p>
+  <table>
+    <thead><tr><th>대출 실행 후 경과</th><th>수수료</th><th>부과 여부</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0개월</td><td class="num">210,000원</td><td>부과</td></tr>
+      <tr><td class="num">12개월</td><td class="num">140,000원</td><td>부과</td></tr>
+      <tr><td class="num">24개월</td><td class="num">70,000원</td><td>부과</td></tr>
+      <tr><td class="num">36개월</td><td class="num">0원</td><td>면제</td></tr>
+    </tbody>
+  </table>
+  <p>대출을 받은 지 3년이 넘었다면 수수료를 0원으로 두고 계산해도 됩니다. 상품별 약정이 우선이니 약정서를 확인하세요.</p>
+
+  <h2>4. 상환방식이 다르면 절약액도 다릅니다</h2>
+  <p>잔액 3,000만원, 5.5% → 4.5%, 남은 4년, 수수료 0원 기준입니다.</p>
+  <table>
+    <thead><tr><th>상환방식</th><th>현재 총 이자</th><th>갈아탄 뒤 총 이자</th><th>총 절약</th></tr></thead>
+    <tbody>
+      <tr><td>원리금균등 (매달 같은 금액)</td><td class="num">3,489,322원</td><td class="num">2,837,019원</td><td class="num">652,303원</td></tr>
+      <tr><td>원금균등 (첫 달이 가장 많음)</td><td class="num">3,368,752원</td><td class="num">2,756,256원</td><td class="num">612,496원</td></tr>
+      <tr><td>만기일시 (이자만 내다 만기 상환)</td><td class="num">6,600,000원</td><td class="num">5,400,000원</td><td class="num">1,200,000원</td></tr>
+    </tbody>
+  </table>
+  <p>같은 금리 차이인데 만기일시의 절약액이 가장 큽니다. 원금을 거의 갚지 않아 이자가 붙는 원금이 계속 크기 때문입니다. 다만 만기일시는 마지막에 원금을 한꺼번에 갚아야 하므로, 갈아탈 때 상환방식까지 바꿀 수 있는지 금융사에 확인해야 합니다.</p>
+
+  <a class="cta" href="https://moneycodi.com/calc/loan-switch/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan-switch&utm_content=mid_cta">
+    <strong>내 잔액·금리로 다시 계산하기 →</strong>
+    대출 종류(신용·주택담보·전세자금)를 고르면 금감원 공시에서 지금 조회한 은행권 금리(중간값)로 갈아탈 금리를 채웁니다. ‘공시 최저금리’도 함께 볼 수 있습니다.
+  </a>
+
+  <h2>5. 갈아탈지 판단하는 순서</h2>
+  <ol>
+    <li><strong>잔액과 실제 적용금리를 확인합니다.</strong> 금융사 앱의 대출 잔액과 약정서의 적용금리(우대금리 반영 후)를 넣으세요.</li>
+    <li><strong>중도상환수수료율과 경과 기간을 봅니다.</strong> 3년이 지났으면 0원입니다.</li>
+    <li><strong>수수료를 뺀 손익분기와 남은 기간을 비교합니다.</strong> 남은 기간이 본전 기간보다 짧으면 갈아타지 않는 편이 낫습니다.</li>
+    <li><strong>갈아탈 금리는 ‘내 조건’으로 다시 봅니다.</strong> 공시 최저금리는 우대조건을 모두 채운 값이라 실제 승인 금리와 다릅니다.</li>
+    <li><strong>부대비용과 DSR을 확인합니다.</strong> 인지세·근저당 설정·말소 비용이 들고, DSR 규제로 한도가 줄 수 있습니다.</li>
+  </ol>
+
+  <h2>6. 계산하지 않은 것</h2>
+  <ul>
+    <li>인지세·근저당 설정·말소 비용 같은 부대비용</li>
+    <li>신용점수·담보·우대조건에 따른 실제 승인 금리와 한도</li>
+    <li>DSR(총부채원리금상환비율) 규제로 갈아타기 한도가 줄어드는 경우</li>
+  </ul>
+  <p>대환은 같은 잔액을 같은 남은 기간·같은 상환방식의 새 대출로 바꾸는 것으로 계산했습니다. 실제 금리·한도는 금융사 심사에 따라 달라집니다.</p>
+
+  <p><strong>함께 보기</strong> · <a href="https://moneycodi.com/calc/loan/200m-24m/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan&utm_content=inline_link">대출 이자 계산</a> · <a href="https://moneycodi.com/calc/prepayment/?utm_source=github&utm_medium=organic&utm_campaign=calc_prepayment&utm_content=inline_link">중도상환수수료 계산</a> · <a href="https://moneycodi.com/guide/loan-repay/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan-switch&utm_content=inline_link">상환방식 3가지 비교 가이드</a> · <a href="https://moneycodi.com/rates/?utm_source=github&utm_medium=organic&utm_campaign=rates&utm_content=inline_link">오늘의 대출 금리 순위</a> · <a href="https://hsangwoo84.github.io/moneycodi-guide/freelancer-tax/">프리랜서 3.3% 종합소득세 환급 계산법</a></p>
+
+  <a class="cta" href="https://moneycodi.com/calc/loan-switch/?utm_source=github&utm_medium=organic&utm_campaign=calc_loan-switch&utm_content=footer_cta">
+    <strong>머니코디 — 대출 갈아타기 절약 진단</strong>
+    회원가입 없이 무료. 결과는 1080×1350 영수증 카드로 저장되고, 링크를 받은 사람은 같은 조건으로 다시 계산할 수 있습니다. moneycodi.com
+  </a>
+
+  <footer>
+    <p>이 글은 참고용 정보이며 금융상품의 판매·중개가 아닙니다. 실제 금리·한도는 신용점수·담보·우대조건과 금융사 심사에 따라 달라지고, 가입 전에 해당 금융사의 최신 약관과 우대조건을 확인해야 합니다.</p>
+    <p>© 2026 머니코디 · <a href="https://github.com/hsangwoo84/moneycodi-guide">GitHub 저장소</a></p>
+  </footer>
+</main>
+</body>
+</html>
