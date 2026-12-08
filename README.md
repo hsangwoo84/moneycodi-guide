@@ -4,9 +4,9 @@
 > 서버비 0원으로 돌아가고, 설치하면 앱처럼 열립니다. → **[moneycodi.com](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)**
 
 [![사이트](https://img.shields.io/badge/moneycodi.com-무료·회원가입%20없음-2f6f4e)](https://moneycodi.com/?utm_source=github&utm_medium=referral&utm_campaign=home&utm_content=inline_link)
-![페이지](https://img.shields.io/badge/공개%20페이지-153개-lightgrey)
+![페이지](https://img.shields.io/badge/공개%20페이지-162개-lightgrey)
 ![가이드](https://img.shields.io/badge/심층%20가이드-25편-lightgrey)
-![계산기](https://img.shields.io/badge/계산기-12종-lightgrey)
+![계산기](https://img.shields.io/badge/계산기-16종-lightgrey)
 ![회사](https://img.shields.io/badge/연봉조회-55만%20사업장-lightgrey)
 
 ---
@@ -35,7 +35,11 @@
 | 금융 뉴스 | 평일 아침 3줄 브리핑 + RSS | [뉴스](https://moneycodi.com/news/?utm_source=github&utm_medium=referral&utm_campaign=news&utm_content=inline_link) |
 | 회사 연봉 | 전국 552,864개 사업장 평균연봉 + 내 연봉 티어·상위 % | [연봉 조회](https://moneycodi.com/calc/salary-tier/?utm_source=github&utm_medium=referral&utm_campaign=salary_tier_launch&utm_content=inline_link) |
 | 내 순자산 티어 (신규) | 가계금융복지조사 2026으로 전국 가구 상위 %·동년배 중앙값 대비 배수, 결과 카드 | [순자산 티어](https://moneycodi.com/calc/wealth-tier/?utm_source=github&utm_medium=referral&utm_campaign=calc_wealth-tier&utm_content=inline_link) |
-| 통신비 낭비 진단 (신규) | 내 요금 vs 1,975개 중 맞춤 TOP 3 · 24개월 차이 금액·절약 영수증 카드 | [낭비 진단](https://moneycodi.com/calc/mvno-save/?utm_source=github&utm_medium=referral&utm_campaign=calc_mvno-save&utm_content=inline_link) |
+| 통신비 낭비 진단 | 내 요금 vs 1,975개 중 맞춤 TOP 3 · 24개월 차이 금액·절약 영수증 카드 | [낭비 진단](https://moneycodi.com/calc/mvno-save/?utm_source=github&utm_medium=referral&utm_campaign=calc_mvno-save&utm_content=inline_link) |
+| 주식 조건 검색 (신규) | 코스피·코스닥 **2,771종목**을 배당수익률·PBR·PER·시총으로. 고배당 4%↑ 516·저PBR 1배 미만 1,698·저PER 10배↓ 789종목, 리츠·스팩 제외, 조건 URL 공유 | [주식 스크리너](https://moneycodi.com/invest/screener/?utm_source=github&utm_medium=referral&utm_campaign=20261208_invest-screener&utm_content=inline_link) |
+| 물타기 평단가 (신규) | 추가 매수 후 새 평단가·총투자금·본전까지 상승률·목표 평단가까지 필요 수량 | [물타기](https://moneycodi.com/calc/stock-avg/?utm_source=github&utm_medium=referral&utm_campaign=20261208_invest-screener&utm_content=inline_link) |
+| 배당금 월수령 (신규) | 배당소득세 15.4% 반영 세후 월 배당, 목표 월 배당에 필요한 투자금 역산, 금융소득 2,000만원 기준 | [배당 월수령](https://moneycodi.com/calc/dividend/?utm_source=github&utm_medium=referral&utm_campaign=20261208_invest-screener&utm_content=inline_link) |
+| 해외주식 양도세 (신규) | 연간 차익 − 250만원 공제, 22% 세액·세후 차익·실효세율, 절세 팁 | [양도세](https://moneycodi.com/calc/us-stock-tax/?utm_source=github&utm_medium=referral&utm_campaign=20261208_invest-screener&utm_content=inline_link) |
 
 ---
 
@@ -58,6 +62,7 @@
 - **프리랜서 3.3% 전체 글**: [프리랜서 3.3% 종합소득세 환급 — 수입별 환급액과 업종별 단순경비율](https://hsangwoo84.github.io/moneycodi-guide/freelancer-tax/) — 수입 1,200만원 290,048원 환급, 5,300만원 안팎부터 추가납부, 인적용역 8개 경비율·노란우산·연금저축 효과
 - **대출 갈아타기 전체 글**: [대출 갈아타기 1년 이자 절약 — 중도상환수수료 손익분기 계산법](https://hsangwoo84.github.io/moneycodi-guide/loan-switch/) — 3,000만원 1%p면 1년 271,181원, 수수료 14만원이면 본전 6개월, 잔액·상환방식별 표
 - **순자산 티어 전체 글**: [내 순자산은 전국 상위 몇 %? — 2026 가계금융복지조사 표 + 통신비 24개월 낭비 계산법](https://hsangwoo84.github.io/moneycodi-guide/wealth-mvno-save/) — 나이대별 중앙값·10분위 경계 표와 1,975건 통신비 계산법
+- **주식 조건 검색 전체 글**: [국내 주식 배당주 조건 검색 — 배당 4%·저PBR·저PER 스크리너와 계산기 3종](https://hsangwoo84.github.io/moneycodi-guide/stock-screener/) — 조건별 종목 수 표(배당 4%↑ 516·PBR 1배 미만 1,698·PER 10배↓ 789), 시총 1조 이상 고배당·저PBR 예시, 물타기·배당·양도세 계산 예시
 
 ---
 
