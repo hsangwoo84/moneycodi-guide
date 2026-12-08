@@ -32,3 +32,5 @@
 **다음** — 평일 16:10 장 마감 후 종가로 자동 갱신(예약 작업 준비 중). 스크리너 조건을 글로 풀어 벨로그·미디엄·GitHub 가이드에도 발행했습니다.
 
 써보고 이상한 숫자가 있으면 알려 주세요. 계산식이 공개돼 있어 바로 고칩니다.
+
+**바로 보기** — [국내 주식 조건 검색](https://moneycodi.com/invest/screener/?d=4-9999&x=1&s=div&utm_source=community&utm_medium=organic&utm_campaign=20261208_invest-screener&utm_content=inline_link) · [물타기 평단가](https://moneycodi.com/calc/stock-avg/?utm_source=community&utm_medium=organic&utm_campaign=20261208_invest-screener&utm_content=inline_link) · [배당금 월수령](https://moneycodi.com/calc/dividend/?utm_source=community&utm_medium=organic&utm_campaign=20261208_invest-screener&utm_content=inline_link) · [해외주식 양도소득세](https://moneycodi.com/calc/us-stock-tax/?utm_source=community&utm_medium=organic&utm_campaign=20261208_invest-screener&utm_content=inline_link)
